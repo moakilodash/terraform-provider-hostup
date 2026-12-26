@@ -1,0 +1,13 @@
+.terraform/
+.terraform.lock.hcl
+*.tfstate*
+*.tfvars*
+*.tfplan
+*.log
+.env*
+*.pem
+*.pub
+*.key
+/bin/
+/dist/
+/terraform-provider-hostup
